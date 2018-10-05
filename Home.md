@@ -1,9 +1,11 @@
-Welcome to the Java-Tutorial wiki!
-Programming
+# Welcome to the Java-Tutorial wiki!
+
+## Programming
 
 
-INTRODUCTION:
+**INTRODUCTION:**
 ++++++++++++++++++++++++++
+
 PREREQUISITE:
 **What kind of knowledge do we need to have before starting programming?**
 
