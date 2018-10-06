@@ -227,7 +227,7 @@ class Name {
 ```java
 /*********************************************************************************** 
 Description : This code prints a line of text. 
-Author : Blank Bug 
+Author : prasanna p
 ***********************************************************************************/
 ```
 ```java 
@@ -253,7 +253,7 @@ d. Modify the code to print your name instead of Hello World.
 ```java
 /**************************************************************************************** 
  Description : This code shows the difference between println and print 
-Author : Blank Bug 
+Author : prasanna p
 **************************************************************************************/
 ```
 ```java
@@ -274,7 +274,7 @@ In the code above, What is the output of the code?
 ```java
 /************************************************************************************** 
 Description : Something about comments. 
-Author : Blank Bug 
+Author : prasanna p
 ***************************************************************************************/
 ```
 ```java
@@ -303,7 +303,7 @@ Author : Blank Bug
 /*****************************************************************************************
 Description:This code shows string concatenation in java. 
             Concatenation is to put things together to make a chain. 
-Author : Blank Bug 
+Author : prasanna p
 *****************************************************************************************/
 ```
 ```java
@@ -326,14 +326,11 @@ public class Concat{
 }
 ```
 
-
-
-
 //Same old Hello World program in a different way.
 
 ```java
 /**Description:Simple hello world program * 
-* @author blankbug
+* @author prasanna p
 * */
 ```
 ```java
