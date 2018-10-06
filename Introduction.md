@@ -104,7 +104,8 @@ class Dog{bark()}
 or we can even write as
 
 `class Dog{`
-       `bark(){You want to put something here}`
+       `bark(){
+          You want to put something here}`
 `}`
 
 What goes inside ()?
@@ -117,13 +118,10 @@ Rewriting above class and method to make the code beautiful:
           `}//end of method bark`
 `}//end of class dog`
 
-
 if we have to write the same thing in Java, we write as:
 `class Dog {`
- `public void bark(){`
-   
+       `public void bark(){`
   `}`
-
 `}`
 
 Let me explain the above code a little.
@@ -131,7 +129,7 @@ The first line is obvious. We have declared a class called Dog. We also know tha
  line is a method. But what about that public and void thing? Well,  in Java there are 
 something called access modifiers. There are mainly three access modifiers in Java namely: 
 public, private and protected. More on these modifiers later. For now, you just need to 
-know, if you use public as your modifier then everybody can access it. Scarry right?
+know, if you use public as your modifier then everybody can access it. Pretty scarry right?
 void: This is a return type. A method in Java can return an integer, true or 
 false( Boolean value), an array of data, string etc. Here, this method doesn't return 
 anything so it is void. Void means empty.
