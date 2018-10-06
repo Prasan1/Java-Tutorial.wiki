@@ -102,27 +102,30 @@ class Dog{method}
 Again suppose, one of the methods is bark. Now, our code becomes:
 class Dog{bark()}
 or we can even write as
-
-`class Dog{`
-       `bark(){
-          You want to put something here}`
-`}`
-
+```java
+class Dog{
+       bark(){
+          You want to put something here
+          }
+}
+```
 What goes inside ()?
 We can put some parameters inside () but hold on to this concept now.
 
 Rewriting above class and method to make the code beautiful:
-
-`class Dog{`
-          `method bark(){`
-          `}//end of method bark`
-`}//end of class dog`
-
+```java
+class Dog{
+          method bark(){
+          }//end of method bark
+}//end of class dog
+```
 if we have to write the same thing in Java, we write as:
-`class Dog {`
-       `public void bark(){`
-  `}`
-`}`
+```java
+class Dog {`
+       public void bark(){
+  }
+}
+```
 
 Let me explain the above code a little.
 The first line is obvious. We have declared a class called Dog. We also know that the second
@@ -140,15 +143,17 @@ Take a break:
 But before taking this code for further discussion let's use a simple java code to
  print a line of text( a string of letters or characters ) on the screen.
 
-`class HelloWorld {`
- `public static void main(String[]args){`
-   `System.out.println("Hey! wats up?");`
-  `}`
+```java
+class HelloWorld {
+  public static void main(String[]args){
+   System.out.println("Hey! wats up?");
+  }
 
-`}`
+}
+```
 
 Output:
- Hey! wats up? 
+ `Hey! wats up? `
 
 In the code above, you will see some weird text which we have not discussed about. 
 These are static, main, String, [] and args.Let's go through each of them one by one.
@@ -203,57 +208,61 @@ so its simple: class Name{ main method{statements;}}
 or,
 
 */
-
-`class Name {`
-    `main method() {`
-        `statement;`
-
-
-    `}`
+```java
+class Name {
+    main method() {
+        statement;
 
 
-`}`
+    }
 
 
+}
+
+```
 
 
 1. Simple Hello World program.
 
+```java
 /*********************************************************************************** 
 Description : This code prints a line of text. 
 Author : Blank Bug 
 ***********************************************************************************/
-`public class HelloWorld{`
-    `public static void main(String [ ] args){`
+```
+```java 
+public class HelloWorld{
+    public static void main(String [ ] args){
 
-        `System.out.println("Hello World!");`
+        System.out.println("Hello World!");
 
 
-    `}`
-
-
-`}`
-
+    }
+}
+```
 Question:
 /*In the code above, a. What is the class name?b. What is the main method?c. Write down 
 the statement from above code.d. Modify the code so it prints your name.
 */
 
+
 2.Difference between print and println statement
+```java
 /**************************************************************************************** 
  Description : This code shows the difference between println and print 
 Author : Blank Bug 
 **************************************************************************************/
-`public class Difference{`
-    `public static void main(String [ ] args){`
-        `System.out.print("A line of text.");`
-        `System.out.print("This line doesn't get printed in a new line.");`
-        `System.out.println("New line starts after this text.");`
-        `System.out.println("LOL println is just like hitting ENTER.");`
-    `}`
+```
 
-`}`
-
+public class Difference{
+   public static void main(String [ ] args){
+     System.out.print("A line of text.");
+     System.out.print("This line doesn't get printed in a new line.");
+     System.out.println("New line starts after this text.");
+     System.out.println("LOL println is just like hitting ENTER.");
+  }
+}
+```
 /* 
 In the code above, What is the output of the code?
 */
