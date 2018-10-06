@@ -53,11 +53,11 @@ a) Main Memory: The main memory is a volatile memory.It stores information while
 
 b)Secondary Memory: If we have to keep the information relatively long time then we use secondary memory devices.eg; hard drive, CD are secondary memory devices.
 
-0 and 1: Computer uses two numbers  0 and 1 to store information. These numbers  ( 0,1 ) are called  binary numbers.Remember: bi  means two.A single binary digit ( 0 or 1 ) is called a Binary DigIT.
+0 and 1: Computer uses two numbers  0 and 1 to store information. These numbers  ( 0,1 ) are called  binary numbers.Remember: bi  means two.A single binary digit ( 0 or 1 ) is called a **B**inary dig**IT**.
 eg. 1001 is of 4 bit.
 
-Select the line below to revel a very famous quote about binary numbers.
---> “There are 10 kinds of people in the world, those that understand binary and those that don't."
+
+ `“There are 10 kinds of people in the world, those that understand binary and those that don't."`
 
 
 What is byte?
