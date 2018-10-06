@@ -153,7 +153,7 @@ class HelloWorld {
 ```
 
 Output:
- `Hey! wats up? `
+ Hey! wats up? 
 
 In the code above, you will see some weird text which we have not discussed about. 
 These are static, main, String, [] and args.Let's go through each of them one by one.
@@ -277,7 +277,7 @@ Description : Something about comments.
 Author : Blank Bug 
 ***************************************************************************************/
 ```
-
+```java
  public class Comments{
      public static void main(String [ ] args){
         System.out.println("// This is a single line comment. ");
@@ -294,7 +294,7 @@ Author : Blank Bug
 
 /* 
   Question: When do you use multi-line comment? 
-            Why it is different from inline comment?
+            Why is it different compared to inline comment?
 */ 
  
  
