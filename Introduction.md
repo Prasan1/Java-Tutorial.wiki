@@ -241,8 +241,11 @@ public class HelloWorld{
 }
 ```
 Question:
-/*In the code above, a. What is the class name?b. What is the main method?c. Write down 
-the statement from above code.d. Modify the code so it prints your name.
+/*In the code above, 
+a. What is the class name?
+b. What is the main method?
+c. Find a statement in above code.
+d. Modify the code to print your name instead of Hello World.
 */
 
 
@@ -268,20 +271,24 @@ In the code above, What is the output of the code?
 */
 
 3. Comments in java
+```java
 /************************************************************************************** 
 Description : Something about comments. 
 Author : Blank Bug 
 ***************************************************************************************/
-`public class Comments{`
-    `public static void main(String [ ] args){`
-        `System.out.println("// This is a single line comment. ");`
-        `System.out.println("/* ....*/  This is a Multiline comments. ");`
-        `System.out.println("Comments are a description of a sourcecode");`
+```
+
+ public class Comments{
+     public static void main(String [ ] args){
+        System.out.println("// This is a single line comment. ");
+        System.out.println("/* ....*/  This is a Multiline comments. ");
+        System.out.println("Comments are a description of a sourcecode");
 
 
-    `}//end of main method`
+    }//end of main method
 
-`}// end of class Comments `
+ }// end of class Comments 
+```
  
  //The Description and the name of the author are inside multi-line comment i.e /* ..*/
 
@@ -292,29 +299,32 @@ Author : Blank Bug
  
  
  4.Concatenation
+```java
 /*****************************************************************************************
 Description:This code shows string concatenation in java. 
             Concatenation is to put things together to make a chain. 
 Author : Blank Bug 
 *****************************************************************************************/
-`public class Concat{`
-    `public static void main(String [ ] args){`
-        `System.out.println("You and "+" I are joined with plus" );`
-        `System.out.println("Concatnation: Combining two or more text.");`
-    `}`
+```
+```java
+public class Concat{
+    public static void main(String [ ] args){
+        System.out.println("You and "+" I are joined with plus" );
+        System.out.println("Concatnation: Combining two or more text.");
+    }
 
-`}`
-
+}
+```
 /*QuestionA. WHAT IS THE OUTPUT OF THE FOLLOWING CODE?*/
+```java
+public class Concat{
+    public static void main(String [ ] args){
+        System.out.println("4"+"3" );
 
-p`ublic class Concat{`
-    `public static void main(String [ ] args){`
-        `System.out.println("4"+"3" );`
+    }
 
-    `}`
-
-`}`
-
+}
+```
 
 
 
