@@ -7,13 +7,11 @@
 ++++++++++++++++++++++++++
 
 PREREQUISITE:
-**What kind of knowledge do we need to have before starting programming?**
+**What kind of knowledge do we need to have before learning programming?**
 
-a)Computer programming is not a study of a computer.Obviously, it means, we do not need to be a computer expert to start programming. However, It is always good to have knowledge about what you study.But let me repeat again, we do not need to be a computer expert to start programming.
-
+a)Computer programming is not a study about computer.Obviously, it means, we do not need to be a computer expert to start programming. However, It is always good to have knowledge about what you study.But let me repeat again, we do not need to be a computer expert to start programming.
 
 b)People may even say "we do not need to have mathematics knowledge for programming." But trust me, mathematics is very important here. You must have a general mathematical skill to succeed.Better take calculus if you want to be rational. Rational knowledge is important here.
-
 
 c) Do you drink coffee? You may have to work a long hour even while learning.
 
@@ -31,7 +29,7 @@ eg. Monitor, Mouse, Keyboard, Disks, Printer etc.
 
 Software: Intangible counterparts to the physical hardware components(Lewis & Loftus, Java software solution 4th edition).In another word, software is the information on a hardware.
 
-Startrek DVD- Disk is a hardware, startrek movie is software.
+"Star trek" DVD- Disk is a hardware, "star trek" movie is software.
 Beatles song on my iPod- iPod is a hardware, a song is a software.
 
 Hardware: Basically, Hardware of a computer can be divided into  3 parts.Viz. 
