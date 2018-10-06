@@ -331,20 +331,23 @@ public class Concat{
 
 //Same old Hello World program in a different way.
 
+```java
 /**Description:Simple hello world program * 
 * @author blankbug
 * */
+```
+```java
+ public class HelloWorld {
+    public static void main(String[]args){
+        HelloWorld hello = new HelloWorld();
+        hello.simpleHello();
+    }
+    public void simpleHello(){
+        System.out.printf("Hello Word!");
+    }
 
-`public class HelloWorld {`
-    `public static void main(String[]args){`
-        `HelloWorld hello = new HelloWorld();`
-        `hello.simpleHello();`
-    `}`
-    `public void simpleHello(){`
-        `System.out.printf("Hello Word!");`
-    `}`
-
-`}`
+}
+```
 //What is the difference between this hello world program and the first hello world program? 
 
 
