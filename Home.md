@@ -69,12 +69,13 @@ Useful Conversion:
     
 
 
-    UNIT                SYMBOL             BYTES
-     bit                                                  either 1 or 0
-    1 byte                                             8 bit
-    1 kilobyte             KB                     1,024 bytes
-    1 megabyte          MB                     1,048,576 bytes
-    1 gigabyte            GB                      1,073,741,824 bytes
+    UNIT                 SYMBOL                    BYTES
+    -----               ---------                  -----
+    **  bit                                           either 1 or 0**
+    1 byte                                         8 bit
+    1 kilobyte             KB                      1,024 bytes
+    1 megabyte             MB                      1,048,576 bytes
+    1 gigabyte             GB                      1,073,741,824 bytes
 
                  (Source: Lewis and Loftus, Java Software Solution 4th edition)
 
